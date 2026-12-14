@@ -1,3 +1,5 @@
+#JUEGO DEL AHORCADO
+#MARCO ESTEBAN SALAZAR NASIMBA
 #INTRODUCCION
 La lógica de programación es un pilar clave para nuestra formación como ingeniero, para complementar todo lo aprendido en clase desarrolle el clásico juego del ahorcado implementado todos los temas vistos durante este periodo de clase.
 #OBJETIVO DEL PROGRAMA
